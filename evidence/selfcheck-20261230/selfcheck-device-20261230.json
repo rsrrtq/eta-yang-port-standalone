@@ -1,0 +1,124 @@
+{
+  "recordedAt": "2026-12-30T09:47:44.814Z",
+  "port": "Yang 06 feature self-check subset",
+  "device": {
+    "serial": "<redacted-device-serial>",
+    "model": "meizu note8",
+    "androidRelease": "8.1.0",
+    "sdk": 27
+  },
+  "apk": {
+    "path": "acceptance/eta-source-tree/app/build/outputs/apk/debug/Eta-v3.4.4-debug.apk",
+    "sha256": "1B89A3DE79821E869FB8E384D3E54D993BA6B7EDD78290E4AE34B9EC81C1898B",
+    "sizeBytes": 35492990,
+    "applicationId": "io.github.mangi.eta",
+    "minSdk": 27,
+    "targetSdk": 37,
+    "versionName": "3.4.4-debug",
+    "versionCode": 2026111302
+  },
+  "install": {
+    "command": "adb install -r",
+    "result": "Success",
+    "firstInstallTime": "2026-12-18 15:05:52",
+    "lastUpdateTime": "2026-12-30 17:39:55",
+    "dataRetained": true
+  },
+  "selfCheck": {
+    "route": "Settings -> About -> Feature self-check",
+    "entryVisible": true,
+    "entryTitle": "功能自检",
+    "entrySummary": "检查权限、数据与已内置功能",
+    "pageTitle": "功能自检",
+    "totalItems": 20,
+    "sections": [
+      "① 权限与环境",
+      "② 数据与存储",
+      "③ 已内置功能（本包确认存在）"
+    ],
+    "initialPendingItems": [
+      "无障碍服务",
+      "后台运行"
+    ],
+    "observedValues": {
+      "overlay": "✔ 正常",
+      "notifications": "✔ 正常",
+      "notificationHistory": "✔ 正常",
+      "accessibility": "✘ 待处理",
+      "background": "✘ 待处理",
+      "usageAccess": "✔ 正常",
+      "root": "✔ 正常",
+      "database": "✔ 正常 · 结构版本 v26（本包预期 26）· 会话 13 · 消息 1135",
+      "crash": "✔ 正常 · 已留 2 份，保存在应用私有目录",
+      "memoryAutoCompact": "✔ 正常 · 已开启 · MEMORY.md 5.6 KB · 冷区 0 B",
+      "sharedFolders": "✔ 正常 · 尚未配置（终端 → Linux 环境可添加）"
+    },
+    "builtinItemsObserved": [
+      "工具串行锁",
+      "界面重连文本去重",
+      "上下文压缩",
+      "记忆冷热分区",
+      "草稿落盘",
+      "崩溃留证",
+      "文本库按需读取",
+      "损坏记录容错",
+      "多会话并发"
+    ]
+  },
+  "interactions": {
+    "refresh": {
+      "action": "tap 重新检测",
+      "result": "summary remained 共 20 项，有 2 项待处理（点条目可跳转处理）",
+      "evidence": [
+        "selfcheck-20261230-top.xml",
+        "selfcheck-20261230-refreshed.xml"
+      ]
+    },
+    "repairAction": {
+      "item": "无障碍服务",
+      "result": "opened com.android.settings/.Settings$AccessibilitySettingsActivity",
+      "evidence": [
+        "selfcheck-20261230-action2.xml"
+      ],
+      "note": "The tap-through enabled Eta's accessibility service in system settings; it was restored afterwards by deleting secure enabled_accessibility_services and setting accessibility_enabled=0, then refreshing the page back to 2 pending items."
+    },
+    "back": {
+      "result": "back arrow returned to Settings with the 功能自检 entry visible",
+      "evidence": [
+        "selfcheck-20261230-back3.xml"
+      ]
+    }
+  },
+  "restoredDeviceState": {
+    "enabledAccessibilityServices": null,
+    "accessibilityEnabled": "0",
+    "finalSelfCheckPendingCount": 2
+  },
+  "logcat": {
+    "file": "selfcheck-20261230-logcat-final.txt",
+    "etaFatalExceptions": 0
+  },
+  "evidenceFiles": [
+    "selfcheck-20261230-start.xml",
+    "selfcheck-20261230-home.xml",
+    "selfcheck-20261230-drawer.xml",
+    "selfcheck-20261230-settings.xml",
+    "selfcheck-20261230-settings-bottom.xml",
+    "selfcheck-20261230-page.xml",
+    "selfcheck-20261230-page2.xml",
+    "selfcheck-20261230-page3.xml",
+    "selfcheck-20261230-page4.xml",
+    "selfcheck-20261230-top.xml",
+    "selfcheck-20261230-refreshed.xml",
+    "selfcheck-20261230-action.xml",
+    "selfcheck-20261230-action2.xml",
+    "selfcheck-20261230-return.xml",
+    "selfcheck-20261230-back.xml",
+    "selfcheck-20261230-back2.xml",
+    "selfcheck-20261230-back3.xml",
+    "selfcheck-20261230-final.xml",
+    "selfcheck-20261230-final2.xml",
+    "selfcheck-20261230-logcat.txt",
+    "selfcheck-20261230-logcat-final.txt"
+  ]
+}

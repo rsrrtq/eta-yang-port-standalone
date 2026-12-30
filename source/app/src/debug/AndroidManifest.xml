@@ -1,0 +1,30 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <activity
+            android:name=".agent.voice.ForegroundCompatibilityAcceptanceActivity"
+            android:exported="true"
+            android:permission="android.permission.DUMP"
+            android:theme="@android:style/Theme.Material.Light.NoActionBar" />
+        <service
+            android:name=".agent.voice.ForegroundCompatibilityProbeService"
+            android:exported="false"
+            android:foregroundServiceType="microphone|mediaPlayback" />
+        <activity
+            android:name=".agent.voice.WaveAcceptanceActivity"
+            android:exported="true"
+            android:permission="android.permission.DUMP"
+            android:theme="@android:style/Theme.Material.Light.NoActionBar" />
+        <service
+            android:name=".agent.voice.WaveRenderingAcceptanceService"
+            android:exported="true"
+            android:permission="android.permission.DUMP" />
+        <service
+            android:name=".agent.tool.ToolSelfCheckAcceptanceService"
+            android:exported="true"
+            android:permission="android.permission.DUMP" />
+        <service
+            android:name=".agent.browser.BrowserNavigationAcceptanceService"
+            android:exported="true"
+            android:permission="android.permission.DUMP" />
+    </application>
+</manifest>

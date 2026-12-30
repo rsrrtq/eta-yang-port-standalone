@@ -1,0 +1,13 @@
+# build outputs and caches
+source/.gradle/
+source/.kotlin/
+source/.idea/
+source/build/
+source/app/build/
+source/**/build/
+source/local.properties
+*.hprof
+
+# release assets are uploaded separately
+dist/
+*.apk

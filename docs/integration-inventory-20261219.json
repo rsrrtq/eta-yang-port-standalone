@@ -1,0 +1,519 @@
+{
+  "passed": true,
+  "errors": [],
+  "target": "official Eta 3.4.4 + API27 fixes + selected Yang behavior ports",
+  "yangLayersApplied": false,
+  "allYangFeaturesPorted": false,
+  "selectedYangBehaviorPorts": [
+    {
+      "layer": 3,
+      "status": "ported-subset",
+      "scope": "actionable context-overflow message suggests compacting context or starting a new conversation; no automatic downgrade/trimming imported"
+    },
+    {
+      "layer": 4,
+      "status": "privacy-safe-subset",
+      "scope": "bounded private crash records; stack and environment only; no exception message or logcat"
+    },
+    {
+      "layer": 5,
+      "status": "ported-subset",
+      "scope": "runtime attach replay omits rendered text deltas; newest attachment takes over live events; original run keeps terminal result delivery; mutating tools serialize behind AgentToolGate while read-only, waiting, network and subagent orchestration calls stay concurrent"
+    },
+    {
+      "layer": 6,
+      "status": "ported-subset",
+      "scope": "feature self-check page in Settings > About covering permissions, data/storage and confirmed built-in features; recent-session capsule list not imported"
+    },
+    {
+      "layer": 8,
+      "status": "ported-subset",
+      "scope": "crash records expire after seven days in addition to the ten-file cap; no notifications or task retry imported"
+    },
+    {
+      "layer": 9,
+      "status": "ported-subset",
+      "scope": "memory auto-compact setting and UI toggle wired to the memory compaction policy; no tool-profile or context-policy changes imported"
+    },
+    {
+      "layer": 17,
+      "status": "metadata-only",
+      "scope": "chunk reference header parse/count; no truncation or cleanup"
+    },
+    {
+      "layer": 19,
+      "status": "ported",
+      "scope": "corrupt transcript preservation and safe diagnostics"
+    },
+    {
+      "layer": 22,
+      "status": "ported-subset",
+      "scope": "per-conversation chat input drafts persist in private SharedPreferences with bounded 500-entry retention; no Room schema change"
+    },
+    {
+      "layer": 23,
+      "status": "ported-subset",
+      "scope": "draft restoration on conversation entry/new/roleplay starts; submission and conversation deletion clear the draft"
+    },
+    {
+      "layer": 26,
+      "status": "ported",
+      "scope": "malformed interrupted tool-call recovery"
+    },
+    {
+      "layer": 27,
+      "status": "ported-subset",
+      "scope": "private MEMORY-ARCHIVE.md cold zone and bounded hot-zone compaction; no Room change"
+    },
+    {
+      "layer": 28,
+      "status": "ported-subset",
+      "scope": "prefix compaction, lowered section threshold and startup convergence using the original archive format"
+    },
+    {
+      "layer": 29,
+      "status": "ported-subset",
+      "scope": "lower hot/target thresholds, short archive sentinel, legacy-sentinel normalization and oldest-section sinking; protected headings keep a summary"
+    },
+    {
+      "layer": 30,
+      "status": "ported",
+      "scope": "capsule long-press and panel action open Eta"
+    }
+  ],
+  "yangApplicationOrder": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "yangLayers": [
+    {
+      "number": 1,
+      "file": "01-features-on-3.3.patch",
+      "sha256": "3585C5F6D4124893E112A103A21BACF1EBBC65C4AF865F701781D5707118DCBC",
+      "paths": [
+        "AGENTS.md",
+        "README.md",
+        "README_EN.md",
+        "app/build.gradle.kts",
+        "app/lint.xml",
+        "app/proguard-rules.pro",
+        "app/src/androidTest/AndroidManifest.xml",
+        "app/src/androidTest/java/io/github/mangi/eta/validation/DisplayProbeActivity.java",
+        "app/src/androidTest/java/io/github/mangi/eta/validation/DisplayProbeProvider.java",
+        "app/src/androidTest/kotlin/io/github/mangi/eta/validation/DeviceUiTreeValidation.kt",
+        "app/src/androidTest/kotlin/io/github/mangi/eta/validation/DeviceValidationRunner.kt",
+        "app/src/main/AndroidManifest.xml",
+        "app/src/main/kotlin/io/github/mangi/eta/EtaApp.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/ModuleMain.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/accessibility/AgentAccessibilityService.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/automation/AgentTaskJobService.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/automation/AgentTaskReceiver.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/automation/AgentTaskRules.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/automation/AgentTaskScheduler.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/automation/AgentTaskTools.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/automation/AgentTriggerMonitorService.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/context/PersonalSearchTools.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/context/VivoPersonalContextQuery.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/device/AgentNotificationHistoryService.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/display/MainScreenFallbackApproval.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/display/RootDisplayCommandMain.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/display/VirtualScreenAppConflictDialog.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/display/VirtualScreenControlBorder.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/display/VirtualScreenHomeActivity.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/display/VirtualScreenIdleTimer.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/display/VirtualScreenNotification.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/display/VirtualScreenProfile.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/display/VirtualScreenRootTextInput.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/display/VirtualScreenRoutingPolicy.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/display/VirtualScreenRunLease.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/display/VirtualScreenSession.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/display/VirtualScreenState.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/display/VirtualScreenSurfaceView.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/display/VirtualScreenUiTools.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/display/VirtualScreenUiTreeAvailability.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/display/VirtualScreenViewerActivity.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/display/VirtualScreenViewport.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/model/AgentContextCompactor.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/model/AgentContextSession.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/model/AgentContextSummarizer.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/model/AgentModelClient.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/model/AgentModelRetry.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/model/AgentPersonalSearchToolCatalog.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/model/AgentPromptBuilder.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/model/AgentSkillToolCatalog.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/model/AgentTaskToolCatalog.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/model/AgentToolCatalog.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/model/AgentVirtualScreenToolCatalog.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/overlay/AgentOverlayText.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/overlay/GestureIndicator.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/phone/NativeSystemOperations.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/phone/PhoneAppTools.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/phone/PhoneCommandMain.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/runtime/AgentExecutionService.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/runtime/AgentExperienceReview.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/runtime/AgentExternalArchivePayload.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/runtime/AgentRuntimeClient.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/runtime/AgentRuntimeIslandBridge.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/runtime/AgentRuntimeRunExecutor.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/runtime/AgentRuntimeService.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/runtime/AgentRuntimeSession.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/runtime/AgentRuntimeWire.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/runtime/AgentTokenUsage.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/skill/SkillAuthoringService.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/skill/SkillModels.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/skill/SkillParser.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/skill/SkillRuntime.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/tool/AgentLocalTools.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/tool/AgentStructuredDeviceTools.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/tool/AgentToolCapabilities.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/tool/AgentToolRequirements.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/web/AgentWebTools.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/web/PublicWebSearch.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/web/WebHttpTransport.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/agent/web/WebResponseDecoder.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/config/Prefs.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/core/ModuleConfig.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/data/datastore/SettingsDataStore.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/data/db/AgentTaskDao.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/data/db/AgentTaskEntities.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/data/db/ConversationDao.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/data/db/ConversationEntities.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/data/db/EtaDatabase.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/data/model/Settings.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/hook/vivo/VivoChatBridge.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/hook/vivo/VivoConversationHistory.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/hook/vivo/VivoHandoff.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/hook/vivo/VivoHooks.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/hook/vivo/VivoIslandNotifications.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/hook/vivo/VivoIslandRelay.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/hook/vivo/VivoIslandWire.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/hook/vivo/VivoReplyProtocol.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/hook/vivo/VivoReplyStream.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/hook/vivo/VivoStreamingTargets.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/hook/vivo/VivoTakeoverPolicy.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/hook/vivo/VivoTurnOwnership.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/ui/MainActivity.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/ui/SettingsScreen.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/ui/app/AgentAppRoot.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/ui/app/AgentAppShell.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/ui/app/AgentAppState.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/ui/app/AgentConversationPersistence.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/ui/app/AgentConversationStore.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/ui/app/AgentMemoryStore.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/ui/app/AgentRunMessageProjector.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/ui/app/BluetoothPermissionUi.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/ui/app/ExternalConversationHistory.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/ui/app/PermissionHealthStore.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/ui/components/ConversationPanePanel.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/ui/components/ConversationSidePaneScaffold.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/ui/components/ConversationStatusCapsules.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/ui/components/ToolIcons.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/ui/model/AgentChatUiState.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/ui/model/AgentMemoryUiState.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/ui/model/AgentUiActions.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/ui/navigation/AppRoute.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/ui/screens/memory/AgentMemoryScreen.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/ui/screens/permissions/PermissionHealthScreen.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/ui/screens/tasks/AgentTasksScreen.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/ui/screens/tasks/AgentTriggerCatalog.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/ui/screens/tasks/VirtualScreenSettingsScreen.kt",
+        "app/src/main/kotlin/io/github/mangi/eta/ui/screens/tools/AgentToolsScreen.kt",
+        "app/src/main/res/values-b+zh+Hans/strings.xml",
+        "app/src/main/res/values-b+zh+Hant/strings.xml",
+        "app/src/main/res/values/strings.xml",
+        "app/src/main/resources/META-INF/xposed/module.prop",
+        "app/src/main/resources/META-INF/xposed/scope.list",
+        "app/src/test/kotlin/com/vivo/ai/chat/StreamingFixtures.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/agent/automation/AgentTaskRulesTest.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/agent/automation/AgentTaskSchedulerTest.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/agent/context/VivoPersonalContextQueryTest.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/agent/display/MainScreenFallbackNotificationTest.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/agent/display/MainScreenFallbackRequestTest.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/agent/display/MainScreenFallbackRoutingTest.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/agent/display/VirtualScreenAccessibilityTest.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/agent/display/VirtualScreenCoordinatesTest.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/agent/display/VirtualScreenFallbackSettingsTest.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/agent/display/VirtualScreenIdleTimerTest.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/agent/display/VirtualScreenNotificationTest.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/agent/display/VirtualScreenProfileTest.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/agent/display/VirtualScreenRoutingTest.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/agent/display/VirtualScreenSurfaceViewTest.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/agent/display/VirtualScreenUiTreeAvailabilityTest.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/agent/display/VirtualScreenViewerStateTest.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/agent/display/VirtualScreenViewportTest.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/agent/model/AgentModelClientLoopTest.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/agent/model/AgentModelRetryTest.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/agent/phone/NativeSystemOperationsTest.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/agent/runtime/AgentRuntimeIslandBridgeTest.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/agent/runtime/AgentRuntimeWireTest.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/agent/runtime/ExperienceReviewPolicyTest.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/agent/skill/SkillAuthoringServiceTest.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/agent/tool/AgentToolRequirementsTest.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/agent/web/AgentWebToolsTest.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/agent/web/PublicWebSearchTest.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/config/PrefsDefaultsTest.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/core/ModuleConfigEntryPackagesTest.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/data/db/AgentTaskDaoTest.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/data/db/EtaDatabaseMigrationTest.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/hook/vivo/VivoConversationHistoryTest.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/hook/vivo/VivoHandoffTest.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/hook/vivo/VivoIslandNotificationsTest.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/hook/vivo/VivoIslandRelayTest.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/hook/vivo/VivoReplyProtocolTest.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/hook/vivo/VivoReplyStreamTest.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/hook/vivo/VivoStreamingTargetsTest.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/hook/vivo/VivoTakeoverPolicyTest.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/hook/vivo/VivoTurnOwnershipTest.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/ui/app/AgentConversationStoreTest.kt",
+        "app/src/test/kotlin/io/github/mangi/eta/ui/app/ExternalConversationHistoryTest.kt",
+        "app/src/test/kotlin/repackage_name/w77.kt",
+        "docs/AUTOMATION.md",
+        "docs/AUTONOMOUS_AGENT_ROADMAP.md",
+        "docs/EXPERIENCE_LEARNING.md",
+        "docs/Screenshots/virtual_screen/app-conflict.png",
+        "docs/Screenshots/virtual_screen/viewer-collapsed.png",
+        "docs/Screenshots/virtual_screen/viewer-keyboard.png",
+        "docs/Screenshots/virtual_screen/virtual-settings.png",
+        "docs/TECHNICAL.md",
+        "docs/TEST_REPORT_2026-10-07.md",
+        "docs/UI_TREE_TEST_2026-10-07.md",
+        "docs/UPSTREAM_INTEGRATION_2026-10-07.md",
+        "docs/VIRTUAL_SCREEN.md",
+        "docs/VIVO_ATOMIC_NOTIFICATIONS.md",
+        "docs/VIVO_PERSONAL_CONTEXT.md",
+        "docs/VIVO_XIAOV.md",
+        "docs/validation/ui-tree-after-2026-10-07.json",
+        "docs/validation/ui-tree-before-2026-10-07.json",
+        "docs/validation/ui-tree-recovery-2026-10-07.json",
+        "gradle/libs.versions.toml"
+      ]
+    },
+    {
+      "number": 2,
+      "file": "02-悬浮窗与胶囊定制.patch",
+      "sha256": "3C29E6C5AE7730995EE2ED902695BE9B3D06ECC920BEF9690066204AEA720B62",
+      "paths": []
+    },
+    {
+      "number": 3,
+      "file": "03-本轮新增功能（增量）.patch",
+      "sha256": "41E0DA9B508FAD6B4328E2677DF313996ED786534C99F31C70AF44E571AD2635",
+      "paths": []
+    },
+    {
+      "number": 4,
+      "file": "04-用量统计+崩溃留证+自动备份（增量）.patch",
+      "sha256": "F0B8377A108BF0D683B97949D59473772EC8F5600243046A51867E69499A313B",
+      "paths": []
+    },
+    {
+      "number": 5,
+      "file": "05-并发多会话+悬浮胶囊会话列表+工具串行锁+文本重复修复（增量）.patch",
+      "sha256": "5F505C1819CD79A26716155B230E2B645A65E50B87DCEE2C18E3EC6F69FFD2C8",
+      "paths": []
+    },
+    {
+      "number": 6,
+      "file": "06-功能自检+悬浮胶囊最近会话（增量）.patch",
+      "sha256": "E5BBA24559B79047D0C1027B6A2ED7316C400FFFB35FBABF59EA87F0BE0F8869",
+      "paths": []
+    },
+    {
+      "number": 7,
+      "file": "07-多开会话修复+弹性并发+提示中文化（增量）.patch",
+      "sha256": "F6007950D21DE34E25D922BA3084C863487623DDD0B2E86B0AA1BA9C3F8C1E78",
+      "paths": []
+    },
+    {
+      "number": 8,
+      "file": "08-健康提醒+进度通知+任务重试+行为核查+诊断包自动化+自检补齐（增量）.patch",
+      "sha256": "EC11237F40F562D3D3729CB855F591CF08BD561442BE7D744A2141433C45CC7B",
+      "paths": []
+    },
+    {
+      "number": 9,
+      "file": "09-工具档细化+上下文三轮压缩+返回栈崩溃与分享修复（增量）.patch",
+      "sha256": "071D1EBB9F17D010A97EF9C5B101DE38538EF25352B0B204F62F088272508028",
+      "paths": []
+    },
+    {
+      "number": 10,
+      "file": "10-版本号递增到2026101020（构建层）.patch",
+      "sha256": "F0A3C51D14FDB144EAB4D7DEEA44760EEE5065D82F654CAAAF69A23D9442C2CA",
+      "paths": []
+    },
+    {
+      "number": 11,
+      "file": "11-插话按会话投递（修串回复）.patch",
+      "sha256": "A4B9112D9B7B56C53C06A7BC346A8B9A029B5AD3DA23B9B37C1D66B1B0A279DB",
+      "paths": []
+    },
+    {
+      "number": 12,
+      "file": "12-顶栏状态行右靠紧凑.patch",
+      "sha256": "61815E179D5E58585D6A12AF5F5D9E74B5442E2C274FF5BEDCB550403C1B5EB4",
+      "paths": []
+    },
+    {
+      "number": 13,
+      "file": "13-功能自检补两条内置项.patch",
+      "sha256": "A4E26871005408399B9818CEC5A6043401DC6E3666A6168C86C11534EA93ED6B",
+      "paths": []
+    },
+    {
+      "number": 14,
+      "file": "14-功能自检补四条内置项（补齐09层与11-13层功能）.patch",
+      "sha256": "D43908AE429328C08FF8C45E361E94B1B5483339DE7162D8BD2B4E6D62AF1B0F",
+      "paths": []
+    },
+    {
+      "number": 15,
+      "file": "15-功能自检补齐新增功能（十四项）.patch",
+      "sha256": "15154F8E96348748B6B41577FCFCBBD48335BA0B79ACAEA0FD2D15ED9ABB043E",
+      "paths": []
+    },
+    {
+      "number": 16,
+      "file": "16-自检工具档文案校正（六档）.patch",
+      "sha256": "5DC571F7B43420514248760AD0D51DC2C48B20189C3665863A2AA7050A95EA60",
+      "paths": []
+    },
+    {
+      "number": 17,
+      "file": "17-文本库体量上限与瘦身（大堆+保尾截断+体检）.patch",
+      "sha256": "36F8317E3696FA1484DCD26756F1577A29E3571361AAD58A8CF0C8C2B213288A",
+      "paths": []
+    },
+    {
+      "number": 18,
+      "file": "18-文本库瘦身修复+读入窗口+journal去重（增量）.patch",
+      "sha256": "4FE46E3BB4BF602DACA325DFA9EBF4ED55FF9D5F12EC0128D3BB40256768EB56",
+      "paths": []
+    },
+    {
+      "number": 19,
+      "file": "19-文本库崩溃修复.patch",
+      "sha256": "8589BAA9C50A709EADE05EF53C3B8AB4B38D4DA27D2C537DA682625B3DA8C127",
+      "paths": []
+    },
+    {
+      "number": 20,
+      "file": "20-备份周期自定义.patch",
+      "sha256": "36118892EE624DA3AE6C1BB01E5237D169AFED65C9F4B6141874D5DDEAF980B8",
+      "paths": []
+    },
+    {
+      "number": 21,
+      "file": "21-极致自动排查（巡检+自定义检测项）.patch",
+      "sha256": "CD30099DD81A8324945D24EB54FD7C969665194B41946DB81AF32D377A167569",
+      "paths": []
+    },
+    {
+      "number": 22,
+      "file": "22-只留自定义模型+草稿落盘+压缩阈值与自检补齐（增量）.patch",
+      "sha256": "D5D5F809321112A6041ED09A14D31820404E9B6C48D2F0E63536E25173B62495",
+      "paths": []
+    },
+    {
+      "number": 23,
+      "file": "23-草稿链路加固（增量）.patch",
+      "sha256": "28191B4ACB747B3FD96237749FEDDA3B3239AF0FD59CBD5BC4B345B904E3AF55",
+      "paths": []
+    },
+    {
+      "number": 24,
+      "file": "24-自检分组折叠+巡检抓崩溃缓冲与墓碑（增量）.patch",
+      "sha256": "99C5BCCBB8BEFFDB59179E29C7E358D64EABB37EB731B57FF19E066F19D0F310",
+      "paths": []
+    },
+    {
+      "number": 25,
+      "file": "25-胶囊未读实时化（增量）.patch",
+      "sha256": "4228390ECDDD136C40DDF145E68BCD52D0286E3519D234E61AE4991FD784B064",
+      "paths": []
+    },
+    {
+      "number": 26,
+      "file": "26-恢复容错.patch",
+      "sha256": "2097F65957E9C71F7CB3CD6732DF8928D104E939A40588CCA799CC596B217046",
+      "paths": []
+    },
+    {
+      "number": 27,
+      "file": "27-记忆精简一劳永逸.patch",
+      "sha256": "4EBCB56DBC1333690B8C9DD84BC5A97A2256F17D05B1416B8120038D04012B33",
+      "paths": []
+    },
+    {
+      "number": 28,
+      "file": "28-记忆压缩第28层.patch",
+      "sha256": "2F2CEF62F928088906BFB7D06E4FF0411E2F6C086CF034A806EFBC0191310029",
+      "paths": []
+    },
+    {
+      "number": 29,
+      "file": "29-记忆完美收敛.patch",
+      "sha256": "BFB9DFDEB350639C11D24B929E1AE32427BDD825BA650E5E538F32EF586DA7DD",
+      "paths": []
+    },
+    {
+      "number": 30,
+      "file": "30-胶囊长按回主页+常驻回主页按钮（增量）.patch",
+      "sha256": "559AF43C92A7B56F536ECDDDB0AC6C61AF5B4507F01FEB48682E8C0DC357BFD9",
+      "paths": []
+    },
+    {
+      "number": 31,
+      "file": "31-虚拟屏小窗整体移植+帽子内嵌（增量）.patch",
+      "sha256": "C56366FB13B946DA0EE209AB2952354898B4A2AF5604FA9FDDE56C2C8413027B",
+      "paths": []
+    }
+  ],
+  "repeatedPaths": {},
+  "mergePolicy": {
+    "buildAndIdentity": "target wins",
+    "manifest": "merge per implemented feature; never replace",
+    "database": "preserve existing schema and add tested migrations",
+    "snapshots": "reference only; do not overwrite target",
+    "nexo": "separate app; semantic ports only"
+  },
+  "etaAuthorities": [
+    "io.github.mangi.eta.accessibility.health"
+  ],
+  "nexoAuthorities": [
+    "io.github.zhh_lgtm.nexo.accessibility.bridge",
+    "io.github.zhh_lgtm.nexo.accessibility.health",
+    "io.github.zhh_lgtm.nexo.androidx-startup",
+    "io.github.zhh_lgtm.nexo.files",
+    "io.github.zhh_lgtm.nexo.hook.telemetry"
+  ]
+}

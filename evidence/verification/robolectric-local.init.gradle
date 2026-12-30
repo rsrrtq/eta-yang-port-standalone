@@ -1,0 +1,6 @@
+// Optional local test setup: avoid Robolectric URL decoding bugs in Windows profiles with spaces.
+allprojects {
+    tasks.withType(Test).configureEach {
+        systemProperty 'robolectric.dependency.dir', 'E:/Android/RobolectricSdk'
+    }
+}

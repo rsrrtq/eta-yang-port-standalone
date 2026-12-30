@@ -1,0 +1,2894 @@
+{
+  "recorded_at": "2026-12-22T20:37:03.499144+08:00",
+  "run": "Windows PowerShell, Gradle --offline, :app:testDebugUnitTest, 2 GiB test worker heap",
+  "totals": {
+    "tests": 2175,
+    "failures": 26,
+    "errors": 0,
+    "skipped": 56,
+    "passed": 2093
+  },
+  "suites": [
+    {
+      "suite": "io.github.mangi.eta.agent.accessibility.AccessibilityNodeIdentityTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.accessibility.AccessibilityPlatformCompatibilityTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.accessibility.AccessibilityQueryExecutorTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.accessibility.AccessibilityWindowObservationTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.accessibility.AgentAccessibilityKeeperTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.accessibility.MainThreadCallGateTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.accessibility.ScreenshotWindowPolicyTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.accessibility.ScrollEventObservationGateTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.accessibility.TextEditPlannerTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.accessibility.WindowContentGenerationsTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.auth.LoopbackAuthorizationReceiverTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.auth.OidcTokenVerifierTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.auth.ProviderCredentialSessionsTest",
+      "tests": 9,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.auth.ProviderOAuthClientTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.browser.BrowserActionArgumentsTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.browser.BrowserDomScriptsTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.browser.BrowserNavigationProbeTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.browser.BrowserNavigationReadinessTest",
+      "tests": 13,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.browser.BrowserPayloadLimiterTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.browser.BrowserScreenshotTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.browser.BrowserSessionRegistryTest",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.context.DmpQueryTransportTest",
+      "tests": 20,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.context.DmpSourceResolverTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.context.PersonalContextBillSummaryTest",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.context.PersonalContextQueryServiceTest",
+      "tests": 18,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.context.PersonalContextRequestTest",
+      "tests": 9,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.context.PersonalContextSourcesTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.device.AgentFileReferenceGatewayTest",
+      "tests": 11,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 1
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.device.AndroidDisplaySizeParserTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.device.BoundedFileCopyTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.device.FocusedWindowParserTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.device.GestureFallbackPolicyTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.device.RootAccessPolicyTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.device.RootCommandEnvelopeTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.device.RootScrollMotionContractTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.device.RootUiAutomatorFallbackTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.device.ScreenObservationMetadataTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.device.ScreenshotOutcomePolicyTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.device.ScrollAxisContractTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.device.ScrollEvidenceContractTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.device.ScrollGestureContractTest",
+      "tests": 9,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.device.ShellActionOutcomePolicyTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.mcp.McpProtocolValidationTest",
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.mcp.McpRunContextTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.media.AgentImageCodecTest",
+      "tests": 9,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.memory.AgentMemoryContextBuilderTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.memory.ConversationMemoryPinsTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.AgentCompactionProviderTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.AgentContextCompactionTest",
+      "tests": 20,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.AgentContextRecoveryTest",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.AgentConversationCodecTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.AgentDeviceResultFormatterTest",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.AgentDeviceToolCatalogTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.AgentFileReferencePromptCodecTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.AgentFileResultFormatterTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.AgentFileToolCatalogTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.AgentFileVisionToolCatalogTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.AgentModelClientLoopTest",
+      "tests": 24,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.AgentModelRetryTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.AgentPersonalResultFormatterTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.AgentPhoneResultFormatterTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.AgentPromptBuilderTest",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.AgentRoleplayRuntimeTest",
+      "tests": 9,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.AgentScreenObservationContractTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.AgentSensitiveTranscriptTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.AgentToolCatalogTest",
+      "tests": 9,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.AgentToolGateTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.AgentTraceFormatterTest",
+      "tests": 27,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.AgentWebToolCatalogTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.AnthropicMessagesProviderTest",
+      "tests": 16,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.AssistantScreenContextProjectionTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.AuthorizedProviderHttpTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.ChatToolCallHistoryTest",
+      "tests": 9,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.CodexResponsesRequestTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.ConversationTitleGeneratorTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.CustomHeaderAndBodyTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.GeminiInteractionsTest",
+      "tests": 23,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.GeminiModelFailureTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.GeminiRuntimeIntegrationTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.GeminiToolSchemaTest",
+      "tests": 9,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.GrokResponsesRequestTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.GrokToolSchemaTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.OpenAiChatCompletionsProviderTest",
+      "tests": 15,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.OpenAiChatToolCallIdsTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.OpenAiResponsesProviderTest",
+      "tests": 11,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.ProviderConnectionProfileTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.ProviderReasoningTest",
+      "tests": 23,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.ProviderRequestHeadersTest",
+      "tests": 9,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.ProviderSseReaderTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.ProviderUrlsTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.SkillInstallModelToolGateTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.model.SkillInstallToolCatalogTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.overlay.AgentOverlayStateTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.overlay.AgentOverlayVisibilityPolicyTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.phone.NativeAppOperationsTest",
+      "tests": 11,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.phone.NativeDownloadsCompatibilityTest",
+      "tests": 6,
+      "failures": 3,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.phone.PhoneBridgeCompatibilityTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.roleplay.CharacterCardCodecTest",
+      "tests": 11,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.roleplay.CharacterWorldbookTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.runtime.AgentContextPersistenceTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.runtime.AgentContinuationBuilderTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.runtime.AgentConversationIdentityTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.runtime.AgentExecutionServiceTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.runtime.AgentExternalArchivePayloadTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.runtime.AgentHistoryRetentionTest",
+      "tests": 6,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 2
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.runtime.AgentRunArchiveStoreTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.runtime.AgentRunCheckpointStoreTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.runtime.AgentRunControllerTest",
+      "tests": 9,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.runtime.AgentRuntimeAttachDeliveryTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.runtime.AgentRuntimeParallelWireTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.runtime.AgentRuntimePolicyTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.runtime.AgentRuntimePreparationFailureTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.runtime.AgentRuntimeRequestConfigResolverTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.runtime.AgentRuntimeResultStoreTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.runtime.AgentRuntimeSafetyTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.runtime.AgentRuntimeScreenOnTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.runtime.AgentRuntimeServiceRetentionTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.runtime.AgentRuntimeSessionTest",
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.runtime.AgentRuntimeWireTest",
+      "tests": 60,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.runtime.EntrySurfaceGuardTest",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.runtime.ExecutionLeaseRegistryTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.runtime.ExecutionStopQueueTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.runtime.GuiControlCoordinatorTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.runtime.RuntimeRunRegistryTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.runtime.SearchSuggestionsPayloadTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.skill.GitHubSkillRepositoryParserTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.skill.PublicGitHubSkillSourceTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.skill.SkillPackageInstallerTest",
+      "tests": 21,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.skill.SkillRecoveryJournalTest",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.skill.SkillResourceReaderTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.skill.SkillRuntimeTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.subagent.SubagentTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.AgentFileOperationsTest",
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 1
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.AlpineEnvironmentInstallerTest",
+      "tests": 11,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.BackgroundCommandNotificationTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.BackgroundCommandRecoveryTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 3
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.BackgroundTerminalJobsTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 6
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.ConsoleSessionControllerTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.DebianAptRecoveryTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 7
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.DebianEnvironmentInstallerTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 1
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.DetachedTaskSupervisorTest",
+      "tests": 10,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 5
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.FileToolDispatcherTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.FileToolIntegrationTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 4
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.FileToolSearchTest",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.LinuxApkAnalysisInstallerTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.LinuxFileExplorerTest",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.OneShotShellTest",
+      "tests": 5,
+      "failures": 5,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.ProotCommandBuilderTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 3
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.PtyInputFramesTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.RootlessLinuxInstallerTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.RootlessTerminalAccessTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 4
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.RootShellTerminalControllerCancellationTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 3
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.RootShellTerminalControllerTest",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 8
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.SharedFolderMountsTest",
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.ShellFileToolBackendTest",
+      "tests": 13,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 4
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.ShellProcessSupervisorTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 1
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.TerminalExecutionContextTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.TerminalKeyEncoderTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.TerminalPrivateStorageTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 1
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.TerminalScreenBufferTest",
+      "tests": 29,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.UserTerminalControllerTest",
+      "tests": 10,
+      "failures": 9,
+      "errors": 0,
+      "skipped": 1
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.tool.AgentAfterActionSummaryTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.tool.AgentColorOsMemoryToolsTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.tool.AgentLocalSkillInstallAuthorizationTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.tool.AgentLocalSkillInstallIntegrationTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.tool.AgentLocalSkillResourceToolTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.tool.AgentLocalToolsPermissionTest",
+      "tests": 21,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.tool.AgentToolRequirementsTest",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.tool.AppInspectionToolTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.tool.AppLaunchVerificationTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.tool.ColorOsMemoryDatabaseQueryTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.tool.ConversationHistoryToolTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.tool.DeviceContextToolTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.tool.DeviceStateMutationsTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.tool.DisplayBrightnessCompatibilityTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.tool.FlymeTimerPreferencesTest",
+      "tests": 16,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.tool.LogcatQueryTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.tool.ObservationReferencePolicyTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.tool.PendingSkillConflictCapabilityParserTest",
+      "tests": 9,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.tool.PrivateDatabaseCompatibilityTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.tool.RootlessDeviceToolsTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.tool.StructuredDeviceCompatibilityTest",
+      "tests": 10,
+      "failures": 6,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.virtualdisplay.CanvasRoutingPolicyTest",
+      "tests": 13,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.virtualdisplay.RootVirtualDisplayBridgeDiagnosticTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.virtualdisplay.VirtualDisplaySessionStateTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.voice.CloudSpeechSynthesisTest",
+      "tests": 9,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.voice.DeepSeekSpeechRecognitionTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.voice.DeepSeekSpeechSynthesisTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.voice.DoubaoTtsCodecTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.voice.EtaAssistantScreenContextTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.voice.EtaVoicePanelTouchTest",
+      "tests": 15,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.voice.EtaWaveFallbackTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.voice.EtaWaveShaderTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 1
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.voice.FileSpeechLifecycleTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.voice.ForegroundServiceCompatTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.voice.MimoSpeechRecognitionTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.voice.MimoSpeechSynthesisTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.voice.OssSpeechSignerTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.voice.SpeechHttpTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.voice.SpeechLifecycleTest",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.voice.SpeechOssUploadTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.voice.SpeechPcmDecoderTest",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.voice.SpeechPcmOutputTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.voice.SpeechPlaybackTest",
+      "tests": 13,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.voice.SpeechProtocolTest",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.voice.SpeechSegmentFadeTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.voice.SpeechTextTest",
+      "tests": 15,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.voice.SpeechTranscriptRefinerTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.voice.SystemSpeechRecognizerTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.web.AgentWebToolsTest",
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.web.BuiltinSearchFallbackTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.web.PublicWebSearchTest",
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.web.WebHttpTransportTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.web.WebPageContentTest",
+      "tests": 14,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.web.WebResponseDecoderTest",
+      "tests": 14,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.AppProcessPolicyTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.config.PowerAssistantTargetTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.config.PrefsDefaultsTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.core.CrashRecorderTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.core.DexKitNativeLibraryFileTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.core.DexKitTargetCacheTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.core.HookInstallReportTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.core.LogSafetyTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.core.LogThrottleTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.core.ModuleConfigEntryPackagesTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.data.db.ChunkedTextInputStreamTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.data.db.ChunkedTextReferenceTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.data.db.EtaDatabaseMigrationTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.data.db.McpEntitiesTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.data.model.AppearanceSettingsTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.data.model.SettingsTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.data.model.SpeechSettingsTest",
+      "tests": 11,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.data.provider.BuiltinProvidersTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.data.provider.CommunityCatalogParserTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.data.provider.GeminiModelCapabilitiesTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.data.provider.OfficialModelCatalogTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.data.provider.ReasoningCapabilityResolverTest",
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.data.repository.AgentMemoryCompactionTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.data.repository.AgentMemoryStoreTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.data.repository.AppearanceSettingsRepositoryTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.data.repository.CharacterMemoryRepositoryTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.data.repository.CharacterRepositoryTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.data.repository.CommunityCatalogRepositoryTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.data.repository.ConversationBranchBoundaryTest",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.data.repository.EtaBackupRepositoryTest",
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.data.repository.EtaBackupStreamingTest",
+      "tests": 9,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.data.repository.GeminiModelCatalogHttpTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.data.repository.GeminiProviderConfigurationTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.data.repository.LinuxBackendSelectionTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.data.repository.LinuxEnvironmentSettingsRepositoryTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.data.repository.ModelRepositoryTest",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.data.repository.NotificationHistoryRepositoryTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.data.repository.ProviderRepositoryTest",
+      "tests": 18,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.data.repository.RemoteModelCatalogHttpTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.data.repository.RemoteModelCatalogTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.data.repository.RemoteModelFetcherCancellationTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.data.repository.RemoteModelFetcherTest",
+      "tests": 20,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.data.repository.RemoteModelReconciliationTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.data.repository.RuntimeConfigRepositoryTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.data.repository.SpeechSettingsRepositoryTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.data.update.AppUpdateCheckerTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.hook.breeno.BreenoConversationHistoryTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.hook.breeno.BreenoHookStateTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.hook.breeno.BreenoRequestImagesTest",
+      "tests": 20,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.hook.breeno.BreenoTargetsTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.hook.hyperos.HyperOsLongPressGestureTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.hook.hyperos.HyperOsPowerPolicyTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.hook.hyperos.HyperOsScreenSearchRequestTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.hook.system.AccessibilityServiceEnforcerTest",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.hook.system.AssistantBindingTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.hook.system.ContextualSearchCallerPolicyTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.hook.xiaoai.XiaoAiHandoffTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.hook.xiaoai.XiaoAiHookStateTest",
+      "tests": 11,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.hook.xiaoai.XiaoAiImagesTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.systemizer.GoogleAppSystemizerInstallerTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.app.AgentAppStateConversationLoadingTest",
+      "tests": 19,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.app.AgentConversationBranchPersistenceTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.app.AgentConversationPersistenceTest",
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.app.AgentConversationRevisionReducerTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.app.AgentConversationStoreTest",
+      "tests": 18,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.app.AgentMessageQueueReducerTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.app.AgentPendingResultRecoveryTest",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.app.AgentRunEventCoalescerTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.app.AgentRunMessageProjectorTest",
+      "tests": 18,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.app.AgentRunRecoveryCoordinatorTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.app.AgentRunStoreTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.app.AgentRuntimeHistoryReducerTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.app.CharacterCardImportMessagesTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.app.ChatDraftStoreTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.app.ConversationMarkdownExporterTest",
+      "tests": 9,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.app.ConversationTimeLabelsTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.app.EnhancementSettingsHistoryTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.app.KimiWebLauncherTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.app.KimiWebUiStateTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.app.LocaleResourcesTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.app.LocalNetworkPermissionTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.app.PlatformVisualCapabilitiesTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.app.RoleplayConversationReducerTest",
+      "tests": 14,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.app.SkillZipImportGatewayTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.app.StartupSplashTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.app.ToolCatalogUiTest",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.app.UiStyleThemeAndScreensTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.app.WorkspaceFileStoreTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.components.AgentChatFinalResultTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.components.AgentChatScrollPolicyTest",
+      "tests": 13,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.components.AgentChatTimelineEntriesTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.components.AgentWorkStepsTest",
+      "tests": 9,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.components.AnsiTextTest",
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.components.ChatConversationKeyTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.components.ChatHistoryPagingTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.components.ConversationPaneMotionTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.components.ConversationPanePanelTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.components.ConversationPaneStateTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.components.HistoryScrollDemandTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.components.InputPopupPositionProviderTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.components.ProviderBrandingTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.components.SearchSuggestionsViewTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.layout.AdaptivePageLayoutTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.MainActivityLaunchRequestsTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.MainActivityTaskPolicyTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.markdown.MarkdownInlineTest",
+      "tests": 11,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.markdown.SmoothTextRevealCoordinatorTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.markdown.SmoothTextRevealPolicyTest",
+      "tests": 18,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.markdown.StaticMarkdownDocumentCacheTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.markdown.StreamingGfmParserTest",
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.markdown.StreamingMarkdownParsingTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.markdown.StreamingMarkdownRestoreStateTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.markdown.StreamingMarkdownStateCacheTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.markdown.TexMathDelimitersTest",
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.model.AgentCompactionUiTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.model.AgentModelPickerProjectorTest",
+      "tests": 11,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.model.CacheUsageDiagnosticsTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.model.ConversationSearchTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.model.SkillDeletionPolicyTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.model.ToolCapabilityProjectionTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.navigation.AgentNavigationRestorationTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.navigation.AppRouteSerializationTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.pages.providers.ProviderComponentsTest",
+      "tests": 11,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.pages.providers.ProviderLoginStoreTest",
+      "tests": 9,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.screens.browser.AgentBrowserActivityTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "io.github.mangi.eta.ui.screens.browser.BrowserAddressTargetTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  ],
+  "issues": [
+    {
+      "suite": "io.github.mangi.eta.agent.device.AgentFileReferenceGatewayTest",
+      "test": "appReadableFilesAndDirectoriesNeverAskForRoot",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Absolute app paths use Unix syntax on Android"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.phone.NativeDownloadsCompatibilityTest",
+      "test": "percentAndUnderscoreRemainLiteralAndProbeNeverReadsRows[27]",
+      "kind": "failure",
+      "reason": "java.io.FileNotFoundException: \\proc\\self\\cmdline (系统找不到指定的路径。)"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.phone.NativeDownloadsCompatibilityTest",
+      "test": "keywordFilteringUsesBoundedSourceOffsetsAndPreservesOutputFields[27]",
+      "kind": "failure",
+      "reason": "java.io.FileNotFoundException: \\proc\\self\\cmdline (系统找不到指定的路径。)"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.phone.NativeDownloadsCompatibilityTest",
+      "test": "scanLimitDoesNotHideUnvisitedMatchesOrClaimTheSearchIsComplete[27]",
+      "kind": "failure",
+      "reason": "java.io.FileNotFoundException: \\proc\\self\\cmdline (系统找不到指定的路径。)"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.runtime.AgentHistoryRetentionTest",
+      "test": "missingChunkFailsInsteadOfReturningEmptyHistory",
+      "kind": "failure",
+      "reason": "java.lang.AssertionError: expected java.lang.Exception to be thrown, but nothing was thrown"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.runtime.AgentHistoryRetentionTest",
+      "test": "incorrectDescriptorLengthIsRejectedAndClosed",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Android descriptor transfers require unlinking an open file"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.runtime.AgentHistoryRetentionTest",
+      "test": "largeRequestsAndResultsUseDescriptorsAndPreserveSummaryMetadata",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Android descriptor transfers require unlinking an open file"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.AgentFileOperationsTest",
+      "test": "atomicOverwriteRetainsExistingPosixPermissions",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: POSIX file permissions are required"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.AlpineEnvironmentInstallerTest",
+      "test": "apkMirrorScriptIsValidPosixShell",
+      "kind": "failure",
+      "reason": "java.io.IOException: Cannot run program \"sh\": CreateProcess error=2, 系统找不到指定的文件。"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.BackgroundCommandRecoveryTest",
+      "test": "restoredInterruptedOutcomeRequiresExitReceiptAndDoesNotOverrideExplicitStop",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Linux process integration requires /proc and native Unix paths"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.BackgroundCommandRecoveryTest",
+      "test": "retainedProcessCannotBeCompletedByAnOwnershipProbe",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Linux process integration requires /proc and native Unix paths"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.BackgroundCommandRecoveryTest",
+      "test": "androidTreeLauncherExecsWithVerifiableOwnershipAndWaitsForRealExit",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Linux process integration requires /proc and native Unix paths"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.BackgroundTerminalJobsTest",
+      "test": "workingDirectoryFailureIsPreservedInTheLog",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Linux process integration requires /proc and native Unix paths"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.BackgroundTerminalJobsTest",
+      "test": "fastCommandsKeepTheirResultsAndNotifyOnce",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Linux process integration requires /proc and native Unix paths"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.BackgroundTerminalJobsTest",
+      "test": "failureTimeoutAndStopRemainDistinguishable",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Linux process integration requires /proc and native Unix paths"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.BackgroundTerminalJobsTest",
+      "test": "cancellingOrTimingOutTheWaitDoesNotStopTheCommand",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Linux process integration requires /proc and native Unix paths"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.BackgroundTerminalJobsTest",
+      "test": "fullOutputSurvivesPreviewTruncationAndHostRecreation",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Linux process integration requires /proc and native Unix paths"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.BackgroundTerminalJobsTest",
+      "test": "commandContinuesAfterReplyAndItsResultIsVisibleToTheNextRun",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Linux process integration requires /proc and native Unix paths"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.DebianAptRecoveryTest",
+      "test": "inconsistentStateAfterInstallIsNotReportedAsSuccessOrRetriedWithAnotherMirror",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: POSIX sh is required"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.DebianAptRecoveryTest",
+      "test": "downloadFailureWithHealthyPackagesStillUsesTheOfficialFallback",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: POSIX sh is required"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.DebianAptRecoveryTest",
+      "test": "failedRepairStopsBeforeInstallingRequestedPackagesOrSwitchingMirrors",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: POSIX sh is required"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.DebianAptRecoveryTest",
+      "test": "brokenDependenciesAreDetectedEvenWithAnEmptyAudit",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: POSIX sh is required"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.DebianAptRecoveryTest",
+      "test": "pendingConfigurationCanCompleteWithoutDependencyRepair",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: POSIX sh is required"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.DebianAptRecoveryTest",
+      "test": "interruptedInstallIsRecoverableOnRetry",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: POSIX sh is required"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.DebianAptRecoveryTest",
+      "test": "healthyPackagesDoNotNeedRecovery",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: POSIX sh is required"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.DebianEnvironmentInstallerTest",
+      "test": "aptMirrorScriptIsValidPosixShell",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: POSIX sh is required"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.DetachedTaskSupervisorTest",
+      "test": "stopCleansRecordOfDeadTask",
+      "kind": "failure",
+      "reason": "java.lang.RuntimeException: Method w in android.util.Log not mocked. See https://developer.android.com/r/studio-ui/build/not-mocked for details."
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.DetachedTaskSupervisorTest",
+      "test": "startedTaskKeepsRunningAfterLauncherExits",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Linux process integration requires /proc and native Unix paths"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.DetachedTaskSupervisorTest",
+      "test": "stopWithMismatchedTokenDoesNotSignalProcess",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: /proc is required for token verification"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.DetachedTaskSupervisorTest",
+      "test": "runningTaskIsAdoptedByNewSupervisorInstance",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Linux process integration requires /proc and native Unix paths"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.DetachedTaskSupervisorTest",
+      "test": "logsRemainReadableAfterTaskExits",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Linux process integration requires /proc and native Unix paths"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.DetachedTaskSupervisorTest",
+      "test": "rejectsStartBeyondCapacity",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Linux process integration requires /proc and native Unix paths"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.FileToolIntegrationTest",
+      "test": "fileAndCommandDefaultsUseTheSameWorkspace",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Linux process integration requires /proc and native Unix paths"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.FileToolIntegrationTest",
+      "test": "explicitUserFilesKeepUtf8PaginationAndRejectStaleEditsWithRootAvailable",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Linux process integration requires /proc and native Unix paths"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.FileToolIntegrationTest",
+      "test": "confirmedRootIsUsedByDefaultWithoutRetryingAsApp",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Linux process integration requires /proc and native Unix paths"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.FileToolIntegrationTest",
+      "test": "unsupportedReferencesAndRevokedRootDoNotRunFileCommands",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Linux process integration requires /proc and native Unix paths"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.OneShotShellTest",
+      "test": "earlyFailureKeepsExitCodeAndStderrWhenInputPipeCloses",
+      "kind": "failure",
+      "reason": "java.lang.RuntimeException: Method w in android.util.Log not mocked. See https://developer.android.com/r/studio-ui/build/not-mocked for details."
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.OneShotShellTest",
+      "test": "transfersInputLargerThanPipeCapacityWithoutTruncation",
+      "kind": "failure",
+      "reason": "java.lang.RuntimeException: Method w in android.util.Log not mocked. See https://developer.android.com/r/studio-ui/build/not-mocked for details."
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.OneShotShellTest",
+      "test": "blockedInputKeepsTimeoutResult",
+      "kind": "failure",
+      "reason": "java.lang.RuntimeException: Method w in android.util.Log not mocked. See https://developer.android.com/r/studio-ui/build/not-mocked for details."
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.OneShotShellTest",
+      "test": "commandWithoutInputCanExitImmediately",
+      "kind": "failure",
+      "reason": "java.lang.RuntimeException: Method w in android.util.Log not mocked. See https://developer.android.com/r/studio-ui/build/not-mocked for details."
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.OneShotShellTest",
+      "test": "earlySuccessDoesNotHideIncompleteInput",
+      "kind": "failure",
+      "reason": "java.lang.RuntimeException: Method w in android.util.Log not mocked. See https://developer.android.com/r/studio-ui/build/not-mocked for details."
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.ProotCommandBuilderTest",
+      "test": "missingNativeComponentsFailBeforeGuestLaunch",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: POSIX sh is required"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.ProotCommandBuilderTest",
+      "test": "packagedExecutableReceivesQuotedGuestArgumentsAndPrivateLoader",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Linux process integration requires /proc and native Unix paths"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.ProotCommandBuilderTest",
+      "test": "publicSharesRequireExplicitAndroidStorageGrant",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Linux process integration requires /proc and native Unix paths"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.RootlessTerminalAccessTest",
+      "test": "fileToolsWriteAndReadAccessiblePathsOutsideWorkspace",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Linux process integration requires /proc and native Unix paths"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.RootlessTerminalAccessTest",
+      "test": "ordinaryReadsReportOffsetsForTheReturnedChunk",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Linux process integration requires /proc and native Unix paths"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.RootlessTerminalAccessTest",
+      "test": "ordinaryFileReadFollowsAccessibleLinksOutsideWorkspace",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Linux process integration requires /proc and native Unix paths"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.RootlessTerminalAccessTest",
+      "test": "ordinaryCommandUsesAppIdentityWithoutGrant",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Linux process integration requires /proc and native Unix paths"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.RootShellTerminalControllerCancellationTest",
+      "test": "interruptAllStopsDescendantProcess",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Linux process integration requires /proc and native Unix paths"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.RootShellTerminalControllerCancellationTest",
+      "test": "completedBackgroundJobCleansGrandchildProcess",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Linux process integration requires /proc and native Unix paths"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.RootShellTerminalControllerCancellationTest",
+      "test": "interruptAllStopsSynchronousCommandWithoutWaitingForTimeout",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Linux process integration requires /proc and native Unix paths"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.RootShellTerminalControllerTest",
+      "test": "outputJustOverDisplayLimitIsMarkedTruncated",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Linux process integration requires /proc and native Unix paths"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.RootShellTerminalControllerTest",
+      "test": "longCommandsCanWriteFiles",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Linux process integration requires /proc and native Unix paths"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.RootShellTerminalControllerTest",
+      "test": "oneShotReturnsObservedRuntimeWithoutMixingMetadataIntoOutput",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Linux process integration requires /proc and native Unix paths"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.RootShellTerminalControllerTest",
+      "test": "sessionExecUsesStoredEnvironmentDespiteRedundantArguments",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Linux process integration requires /proc and native Unix paths"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.RootShellTerminalControllerTest",
+      "test": "sessionExecKeepsShellEnvironment",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Linux process integration requires /proc and native Unix paths"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.RootShellTerminalControllerTest",
+      "test": "terminalExecAcceptsExtraFieldsAndUsesExecutionDefaults",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Linux process integration requires /proc and native Unix paths"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.RootShellTerminalControllerTest",
+      "test": "stoppingBackgroundJobDoesNotCloseTerminalSession",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Linux process integration requires /proc and native Unix paths"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.RootShellTerminalControllerTest",
+      "test": "terminalLogsDoNotContainCommandOrWorkingDirectory",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Linux process integration requires /proc and native Unix paths"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.ShellFileToolBackendTest",
+      "test": "resolvePreservesQuotedPathsAndUsesEnvironmentHome",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: POSIX sh is required"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.ShellFileToolBackendTest",
+      "test": "writesCheckHashBeforeRedirectionAndKeepReplacementOutOfScript",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Linux process integration requires /proc and native Unix paths"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.ShellFileToolBackendTest",
+      "test": "batchedStatScriptKeepsNewlinesAndQuotesOutOfRecordFraming",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Linux process integration requires /proc and native Unix paths"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.ShellFileToolBackendTest",
+      "test": "statPassesRealNewlineFormatAndPathAsSeparateLiteralArguments",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Linux process integration requires /proc and native Unix paths"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.ShellProcessSupervisorTest",
+      "test": "interactiveRootConsoleAvoidsBusyBoxAshWithSigwinchBug",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: POSIX sh is required"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.TerminalPrivateStorageTest",
+      "test": "ordinaryDirectoriesCanBeCreatedWhenLegacyParentIsNotWritable",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Unix directory permissions are required"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.UserTerminalControllerTest",
+      "test": "sessionLimitIsEnforced",
+      "kind": "failure",
+      "reason": "java.lang.RuntimeException: Method w in android.util.Log not mocked. See https://developer.android.com/r/studio-ui/build/not-mocked for details."
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.UserTerminalControllerTest",
+      "test": "execStreamsOutputBeforeCompletion",
+      "kind": "failure",
+      "reason": "java.lang.RuntimeException: Method w in android.util.Log not mocked. See https://developer.android.com/r/studio-ui/build/not-mocked for details."
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.UserTerminalControllerTest",
+      "test": "sessionsCoexistAndKeepIndependentState",
+      "kind": "failure",
+      "reason": "java.lang.RuntimeException: Method w in android.util.Log not mocked. See https://developer.android.com/r/studio-ui/build/not-mocked for details."
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.UserTerminalControllerTest",
+      "test": "nonZeroExitCodeIsReported",
+      "kind": "failure",
+      "reason": "java.lang.RuntimeException: Method w in android.util.Log not mocked. See https://developer.android.com/r/studio-ui/build/not-mocked for details."
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.UserTerminalControllerTest",
+      "test": "sessionKeepsCwdAndEnvironmentAcrossExec",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Linux process integration requires /proc and native Unix paths"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.UserTerminalControllerTest",
+      "test": "stopSessionTerminatesLongCommand",
+      "kind": "failure",
+      "reason": "java.lang.RuntimeException: Method w in android.util.Log not mocked. See https://developer.android.com/r/studio-ui/build/not-mocked for details."
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.UserTerminalControllerTest",
+      "test": "statusMarkerIsNotLeakedToOutput",
+      "kind": "failure",
+      "reason": "java.lang.RuntimeException: Method w in android.util.Log not mocked. See https://developer.android.com/r/studio-ui/build/not-mocked for details."
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.UserTerminalControllerTest",
+      "test": "exitCommandClosesSessionAndReopenWorks",
+      "kind": "failure",
+      "reason": "java.lang.RuntimeException: Method w in android.util.Log not mocked. See https://developer.android.com/r/studio-ui/build/not-mocked for details."
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.UserTerminalControllerTest",
+      "test": "stopSessionOnlyTerminatesTargetSession",
+      "kind": "failure",
+      "reason": "java.lang.RuntimeException: Method w in android.util.Log not mocked. See https://developer.android.com/r/studio-ui/build/not-mocked for details."
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.terminal.UserTerminalControllerTest",
+      "test": "interactiveCommandReadsStdinInputWithoutEatingStatusMarker",
+      "kind": "failure",
+      "reason": "java.lang.RuntimeException: Method w in android.util.Log not mocked. See https://developer.android.com/r/studio-ui/build/not-mocked for details."
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.tool.StructuredDeviceCompatibilityTest",
+      "test": "oreoDiskstatsUsesCombinedSizesWithoutInventingDataBytes[27]",
+      "kind": "failure",
+      "reason": "java.io.FileNotFoundException: \\proc\\self\\cmdline (系统找不到指定的路径。)"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.tool.StructuredDeviceCompatibilityTest",
+      "test": "disconnectedOreoListenerReportsConnectionStateWithoutTryingShell",
+      "kind": "failure",
+      "reason": "java.io.FileNotFoundException: \\proc\\self\\cmdline (系统找不到指定的路径。)"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.tool.StructuredDeviceCompatibilityTest",
+      "test": "oreoWithoutListenerReportsMissingAccessWithoutTryingUnsupportedShell",
+      "kind": "failure",
+      "reason": "java.io.FileNotFoundException: \\proc\\self\\cmdline (系统找不到指定的路径。)"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.tool.StructuredDeviceCompatibilityTest",
+      "test": "malformedOrIncompleteStatisticsNeverBecomeZeroSizedApps[27]",
+      "kind": "failure",
+      "reason": "java.io.FileNotFoundException: \\proc\\self\\cmdline (系统找不到指定的路径。)"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.tool.StructuredDeviceCompatibilityTest",
+      "test": "newerDiskstatsPreservesBreakdownAndCountsCacheOnce[27]",
+      "kind": "failure",
+      "reason": "java.io.FileNotFoundException: \\proc\\self\\cmdline (系统找不到指定的路径。)"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.tool.StructuredDeviceCompatibilityTest",
+      "test": "rootedDeviceUsesAuthorizedListenerWithoutExecutingShell[27]",
+      "kind": "failure",
+      "reason": "java.io.FileNotFoundException: \\proc\\self\\cmdline (系统找不到指定的路径。)"
+    },
+    {
+      "suite": "io.github.mangi.eta.agent.voice.EtaWaveShaderTest",
+      "test": "effectCompilesWithAndroidShaderCompiler",
+      "kind": "skipped",
+      "reason": "org.junit.AssumptionViolatedException: Native test runtime lacks child shader support: got: <java.lang.IllegalArgumentException: error: 1: cannot swizzle value of type 'shader'\n1 error\n>, expected: null"
+    }
+  ]
+}
